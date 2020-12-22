@@ -1,4 +1,4 @@
-# Reunión 7: Atienden Rafael Serrano, Sergio Pérez, Alejandro Nieto, Aaron, Jorge Sánchez
+# Reunión 7: Atienden Rafael Serrano, Sergio Pérez, Alejandro Nieto, Aaron Peces, Jorge Sánchez
 ## Fecha de la reunión: 01-12-2020
 ## Temas tratados
 -Aaron ha conseguido implementar el agente de la base de datos.
