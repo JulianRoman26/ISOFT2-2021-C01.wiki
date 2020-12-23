@@ -14,6 +14,14 @@ Mi opinión del trabajo es que no nos hemos informado correctamente y entonces s
 
 Bajo mi punto de vista enfocamos mal el proyecto desde un principio, ya que nos hemos centrado demasiado en la implementación y lo que realmente puntua aqui son las nuevas tecnologías con las que nos enfrentábamos (git,maven,junit...). Esto se debe a que no habíamos trabajado nunca antes de la forma en la que este laboratorio exige. Aún asi creo que el laboratorio ayuda mucho a entender de una forma superficial como se enfocan los proyectos en el mundo laboral e irónicamente me ha gustado encontrarme con algunos problemas que podríamos encontrarnos el día de mañana. Respecto al equipo, estoy bastante contento ya que todos se conocían de antes y yo entré nuevo, lo que no fue ningún inconveniente para ellos. Nos hemos ido reuniendo todas las semanas para comentar los avances y asignar tareas a cada uno, y cuando alguien ha necesitado ayuda siempre la ha tenido por parte de algún integrante. A grandes rasgos, estoy satisfecho con el trabajo del equipo aunque sé que lo podríamos haber hecho mejor si el enfoque hubiera sido diferente desde un principio.
 
+# Jorge Sánchez Ramos
+
+Me ha parecido un proyecto interesante que nos ha puesto en un escenario  muy parecido al de una situación real, ya que empezamos a organizarnos de una manera que a nuestro parecer era la correcta (empezamos primero en grupo, luego seguimos individual y al final nos dividimos en grupos ya organizados correctamente), pero conforme pasaba el tiempo nos surgieron nuevos problemas que solucionar y claro, nosotros necesitábamos seguir adelante con el trabajo y no entretenernos mucho con los fallos, porque entre parciales y demás tareas de otras asignaturas se nos echaba el tiempo encima. Al final supimos solventar la mayoría de las dificultades a pesar de los contratiempos.
+
+Este trabajo me  ha ayudado mucho no sólo a nivel general, sino también a nivel particular porque así en un futuro me hará ser más organizado y productivo. Además me ha gustado utilizar nuevas herramientas como Maven, JUnit e incluso el propio GitHub, a pesar de que el aprendizaje y el nuevo uso de todo esto nos haya pasado factura con respecto al tiempo, pero gracias al acelerón final conseguimos sacar gran parte del proyecto.
+
+En resumen el proyecto me ha resultado interesante y entretenido, lógicamente también ha tenido su parte de dificultad, me ha puesto en una situación real y ha hecho que sea consciente de lo que me voy a encontrar en un futuro, al final de la carrera. Muy contento con mi grupo, con el trabajo realizado y con la buena relación que hemos tenido, tenemos y vamos a seguir teniendo.
+
 
 
 
