@@ -1,0 +1,1 @@
+Archivos que contienen las valoraciones de los distintos miembros del grupo respecto a la forma de trabajar, los problemas y los detalles de la planificación 
