@@ -8,7 +8,7 @@ El proyecto en general me ha parecido muy interesante, ya que es algo muy pareci
 
 # Sergio Pérez Morales
 
-Mi opinión del trabajo es que no nos hemos informado correctamente y entonces sabríamos resolver los conflictos que teníamos en las ramas de git, o que hemos interpretado mal las cosas y por eso . En el apartado de trabajo en equipo yo creo que hemos trabajado bien en equipo, sin sobrecargar a ningún miembro, y si alguien tenía dudas o no sabia como desarrollar una parte del programa, nos reuníamos para ayudarle cuanto antes y continuar cada uno su parte. Con la base de datos tuvimos alguna dificultad, pero despues con la raspberry de Aaron tuvimos acceso a alg
+Mi opinión del trabajo es que no nos hemos informado correctamente y entonces sabríamos resolver los conflictos que teníamos en las ramas de git, o que hemos interpretado mal las cosas y por eso . En el apartado de trabajo en equipo yo creo que hemos trabajado bien en equipo, sin sobrecargar a ningún miembro, y si alguien tenía dudas o no sabia como desarrollar una parte del programa, nos reuníamos para ayudarle cuanto antes y continuar cada uno su parte. Con la base de datos tuvimos alguna dificultad, pero después con la raspberry de Aaron tuvimos acceso a alg
 
 # Aarón Peces García
 
@@ -23,6 +23,10 @@ Este trabajo me  ha ayudado mucho no sólo a nivel general, sino también a nive
 En resumen el proyecto me ha resultado interesante y entretenido, lógicamente también ha tenido su parte de dificultad, me ha puesto en una situación real y ha hecho que sea consciente de lo que me voy a encontrar en un futuro, al final de la carrera. Muy contento con mi grupo, con el trabajo realizado y con la buena relación que hemos tenido, tenemos y vamos a seguir teniendo.
 
 
+# Rafael Serrano Gamarra
 
+La practica me ha resultado muy interesante puesto que se aproxima mucho a un proyecto real. Esta nueva forma de trabajar me ha parecido muy útil y seguro que la utilizare en futuros proyectos. En cuanto a la herramienta de Git, para mi ha sido todo un descubrimiento, muy útil y, aunque al principio sea bastante compleja, después facilita y mucho el trabajo y la coordinación entre miembros del grupo de trabajo. Si que es verdad que he echado en falta un poco de orientación, sobre todo al principio del proyecto cuando no sabemos utilizar las herramientas. 
+En cuanto a la forma de trabajo, me ha parecido muy interesante, aunque para llevarla a cabo se necesita constancia. Dicha constancia es lo que mas se me ha atragantado, no por el hecho de trabajar, sino porque se me hace muy difícil compaginarla con las demás asignaturas, exámenes, otros trabajos...
 
+Al final de todo me quedo con el esfuerzo y trabajo de los compañeros y con la experiencia de haber trabajado de esta forma.
 
