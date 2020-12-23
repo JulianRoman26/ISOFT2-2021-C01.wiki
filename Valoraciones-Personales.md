@@ -30,3 +30,9 @@ En cuanto a la forma de trabajo, me ha parecido muy interesante, aunque para lle
 
 Al final de todo me quedo con el esfuerzo y trabajo de los compañeros y con la experiencia de haber trabajado de esta forma.
 
+# Alejandro Nieto Molina
+
+Esta práctica de laboratorio me ha parecido muy útil e interesante, ya que era la primera vez que hacíamos un trabajo de este tipo, y yo creo que nos ha cambiado la perspectiva a la hora de trabajar en grupo, además de hacernos una idea de como vamos a tener que hacer frente a distintos proyectos y organizarnos en un futuro. En cuánto a la elaboración del trabajo en grupo, considero que tuvimos bastantes problemas al iniciar el proyecto, ya que todo era nuevo para nosotros, pero a medida que fue avanzando el curso, llegó un punto en el que cambió nuestra forma de ver el proyecto y de trabajo, aunque este cambio tardó en llegar ya que dejamos el proyecto un poco de lado debido a los exámenes y trabajos de las otras asignaturas. Otra cosa a destacar ha sido el descubrimiento de la herramienta Git, que me ha parecido una herramienta especialmente útil a la hora de trabajar en equipo, y que a partir de ahora nos facilitará mucho la elaboración de futuros proyectos.
+
+Aunque el resultado del proyecto no ha sido el deseado, gracias a la experiencia y el trabajo en equipo, he aprendido bastante y he cambiado mi manera de enfrentar este tipo de tareas.  
+
