@@ -11,3 +11,4 @@
 
 -mySQL (Tecnología de BBDD relacionales usada).
 
+-JUnit (testing del sistema)
